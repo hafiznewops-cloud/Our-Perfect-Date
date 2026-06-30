@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Great+Vibes&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Quicksand", sans-serif;
+  --font-handwritten: "Great Vibes", cursive;
+
+  --color-artistic-bg: #FFF5F7;
+  --color-artistic-rose: #B76E79;
+  --color-artistic-cocoa: #5D4037;
+  --color-artistic-muted: #8D6E63;
+  --color-artistic-tender: #FF8FA3;
+  --color-artistic-sweet: #F8C8DC;
+  --color-artistic-pale: #FDF0F3;
+  --color-artistic-soft: #FFB7C5;
+}
+
+/* Custom styles for a polished feeling */
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom aspect ratio fallback if needed */
+.aspect-4\/3 {
+  aspect-ratio: 4 / 3;
+}
+
+/* Smooth custom pink scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fff5f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #fecdd3;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f43f5e;
+}

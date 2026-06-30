@@ -1,0 +1,6 @@
+{
+  "name": "Our Perfect Date ❤️",
+  "description": "An elegant, romantic web journey to plan our perfect date, complete with memories, custom love messages, and interactive surprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
